@@ -4,7 +4,7 @@ from time import sleep
 # --- [Pin Configuration] ---
 # Servo Motor setup 
 # (Check your servo's pulse width specs. Usually 0.0005~0.0024 works for SG90/MG996R)
-servo = AngularServo(18, min_angle=-90, max_angle=90, min_pulse_width=0.0005, max_pulse_width=0.0024)
+servo = AngularServo(17, min_angle=-90, max_angle=90, min_pulse_width=0.0005, max_pulse_width=0.0024)
 
 # DC Motor (Rear wheels) setup
 # Adjust 'forward' and 'backward' pin numbers based on your wiring
@@ -52,9 +52,9 @@ try:
         elif cmd == 's':
             go_backward(0.6)  # Backward at 60% speed
         elif cmd == 'a':
-            set_steering(-170) # Turn Left 45 degrees
+            set_steering(-45) # Turn Left 45 degrees
         elif cmd == 'd':
-            set_steering(180)  # Turn Right 45 degrees
+            set_steering(45)  # Turn Right 45 degrees
         elif cmd == 'q':
             stop_car()
             set_steering(0)   # Center wheels
